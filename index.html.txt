@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>அழகி இ-சேவை மையம்</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(to bottom right, #f7d6ff, #e6f7ff);
+            margin: 0;
+            text-align: center;
+        }
+        header {
+            background-color: #660066;
+            color: white;
+            padding: 20px 0;
+            font-size: 26px;
+            font-weight: bold;
+        }
+        nav {
+            background-color: #990099;
+            padding: 10px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 8px 16px;
+            display: inline-block;
+            font-weight: bold;
+        }
+        nav a:hover {
+            background-color: #cc33cc;
+            border-radius: 8px;
+        }
+        section {
+            padding: 20px;
+        }
+        footer {
+            background-color: #660066;
+            color: white;
+            padding: 10px;
+            font-size: 14px;
+        }
+        .card {
+            background-color: white;
+            border-radius: 12px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.2);
+            padding: 20px;
+            margin: 20px auto;
+            max-width: 400px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>🌸 அழகி இ-சேவை மையம் 🌸</header>
+
+    <nav>
+        <a href="#">முகப்பு</a>
+        <a href="#">சேவைகள்</a>
+        <a href="#">தொடர்பு</a>
+    </nav>
+
+    <section>
+        <div class="card">
+            <h2>வரவேற்பு!</h2>
+            <p>அழகி இ-சேவை மையம் உங்கள் அனைத்து அரசாங்க சேவைகளுக்கும் ஒரே இடம்!</p>
+        </div>
+
+        <div class="card">
+            <h3>சேவைகள்:</h3>
+            <ul style="text-align:left; max-width:300px; margin:auto;">
+                <li>ஆதார் அட்டை சேவை</li>
+                <li>வாக்காளர் அட்டை பதிவு</li>
+                <li>பான் கார்ட் விண்ணப்பம்</li>
+                <li>ரேஷன் கார்ட் புதுப்பிப்பு</li>
+                <li>மின்சாரம் பில் கட்டணம்</li>
+            </ul>
+        </div>
+    </section>
+
+    <footer>
+        📍 வில்லுப்புரம் | 📞 98765 43210 | © 2025 அழகி இ-சேவை மையம்
+    </footer>
+
+</body>
+</html>
